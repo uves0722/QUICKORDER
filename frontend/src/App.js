@@ -1,6 +1,7 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { Toaster } from 'sonner';
+import { Analytics } from '@vercel/analytics/react';
 import CustomerLanding from './pages/CustomerLanding';
 import AdminLogin from './pages/AdminLogin';
 import AdminDashboard from './pages/AdminDashboard';
@@ -18,6 +19,7 @@ function App() {
       <Router>
         <div className="min-h-screen bg-background">
           <Toaster position="top-right" richColors />
+          <Analytics />
           <Routes>
             {/* Customer Routes */}
             <Route path="/" element={<CustomerLanding />} />
